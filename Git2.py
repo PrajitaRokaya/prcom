@@ -17,3 +17,14 @@
 
 # To pull the merged code from github
 # git pull origin {branch_name}/master
+
+# Recommended Flow 
+# before pushing your changes 
+# Switch to master 
+# Pull from master 
+# Internal merge with your branch with master 
+# Push from your branch 
+# Create PR
+
+# PR => Pull Request
+# Request to the owner of github to merge your code with master 
